@@ -1,0 +1,15 @@
+## RECSRecommendations Upload File
+## RECS''## RECS'' indicates a Recommendations pre-process header. Please do not remove these lines.
+## RECS
+## RECSUse this file to upload product display information to Recommendations. Each product has its own row. Each line must contain 19 values and if not all are filled a space should be left.
+## RECSentity.id,entity.name,entity.categoryId,entity.message,entity.thumbnailUrl,entity.value,entity.pageUrl,entity.inventory,entity.margin,entity.releaseDate,entity.onSale,entity.tags,entity.brand,entity.custom5,entity.custom6,entity.custom7,entity.custom8,entity.custom9,entity.custom10
+demo-001,Trail Running Shoes,Footwear,Lightweight shoes for rough trails,https://picsum.photos/id/21/400/400,89.99,https://example.com/products/demo-001,25,,,,,Summit,,,,,,
+demo-002,Classic Leather Backpack,Bags,Everyday leather backpack,https://picsum.photos/id/22/400/400,129.00,https://example.com/products/demo-002,12,,,,,Northline,,,,,,
+demo-003,Insulated Water Bottle,Outdoor,Keeps drinks cold for 24 hours,https://picsum.photos/id/23/400/400,24.50,https://example.com/products/demo-003,80,,,,,Summit,,,,,,
+demo-004,Wireless Headphones,Electronics,Noise cancelling over-ear headphones,https://picsum.photos/id/24/400/400,199.00,https://example.com/products/demo-004,30,,,,,Sonic,,,,,,
+demo-005,Cotton Crew T-Shirt,Apparel,Soft organic cotton tee,https://picsum.photos/id/25/400/400,19.99,https://example.com/products/demo-005,150,,,,,Plain,,,,,,
+demo-006,Ceramic Coffee Mug,Home,Handmade 12 oz mug,https://picsum.photos/id/26/400/400,14.00,https://example.com/products/demo-006,60,,,,,Hearth,,,,,,
+demo-007,Yoga Mat Pro,Fitness,Non-slip 6 mm mat,https://picsum.photos/id/27/400/400,45.00,https://example.com/products/demo-007,40,,,,,Flow,,,,,,
+demo-008,Smart Fitness Watch,Electronics,Heart rate and sleep tracking,https://picsum.photos/id/28/400/400,149.00,https://example.com/products/demo-008,18,,,,,Pulse,,,,,,
+demo-009,Canvas Weekender Bag,Bags,Spacious carry-on duffel,https://picsum.photos/id/29/400/400,79.00,https://example.com/products/demo-009,22,,,,,Northline,,,,,,
+demo-010,Desk Lamp LED,Home,Dimmable lamp with USB charging,https://picsum.photos/id/30/400/400,34.99,https://example.com/products/demo-010,55,,,,,Lumen,,,,,,
